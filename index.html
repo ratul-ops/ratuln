@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Connect</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Firebase v8 -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+<script src="firebaseConfig.js"></script>
+<script defer src="app.js"></script>
+
+</head>
+
+<body>
+
+<!-- ================= Navbar ================= -->
+
+<nav class="navbar">
+
+<div class="logo">
+🎓 Student Connect
+</div>
+
+<div class="navButtons">
+
+<button id="settingsBtn">
+Settings
+</button>
+
+<button id="logoutBtn">
+Logout
+</button>
+
+</div>
+
+</nav>
+
+<!-- ================= Login ================= -->
+
+<div id="loginPage" class="page">
+
+<div class="loginCard">
+
+<h1>Welcome</h1>
+
+<p>Login with Google</p>
+
+<button id="loginBtn">
+
+Continue with Google
+
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= Profile ================= -->
+
+<div id="profilePage" class="page hide">
+
+<div class="formCard">
+
+<h2>Create Profile</h2>
+
+<input
+type="text"
+id="name"
+placeholder="Full Name">
+
+<input
+type="email"
+id="email"
+placeholder="Email"
+readonly>
+
+<input
+type="text"
+id="university"
+placeholder="University">
+
+<input
+type="text"
+id="department"
+placeholder="Department">
+
+<input
+type="text"
+id="batch"
+placeholder="Batch">
+
+<input
+type="text"
+id="session"
+placeholder="Session">
+
+<input
+type="text"
+id="location"
+placeholder="Location">
+
+<input
+type="text"
+id="interests"
+placeholder="Programming, AI, Design">
+
+<textarea
+id="about"
+placeholder="About Yourself"></textarea>
+
+<button id="saveProfile">
+
+Save Profile
+
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= Home ================= -->
+
+<div id="homePage" class="page hide">
+
+<div class="container">
+
+<!-- Left -->
+
+<div class="leftPanel">
+
+<h3>Search Student</h3>
+
+<input
+id="searchInput"
+placeholder="Search Name">
+
+<button id="searchBtn">
+
+Search
+
+</button>
+
+<div id="searchResult"></div>
+
+</div>
+
+<!-- Center -->
+
+<div class="feedPanel">
+
+<h2>Student Feed</h2>
+
+<div id="feed"></div>
+
+</div>
+
+<!-- Right -->
+
+<div class="rightPanel"><hr style="margin:20px 0;">
+
+<h3>Friend Requests</h3>
+
+<div id="friendRequests">
+
+No Requests
+
+</div>
+
+<div class="profileBox">
+
+<h3>My Profile</h3>
+
+<p id="myName"></p>
+
+<p id="myUniversity"></p>
+
+<p id="myDepartment"></p>
+
+<p id="myBatch"></p>
+
+<p id="mySession"></p>
+
+<p id="myLocation"></p>
+<p id="myStatus">
+🟢 Offline
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Settings ================= -->
+
+<div
+id="settingsPage"
+class="page hide">
+
+<div class="formCard">
+
+<h2>Edit Profile</h2>
+
+<input id="updateName">
+
+<input id="updateUniversity">
+
+<input id="updateDepartment">
+
+<input id="updateBatch">
+
+<input id="updateSession">
+
+<input id="updateLocation">
+
+<input id="updateInterests">
+
+<textarea
+id="updateAbout"></textarea>
+
+<button id="updateBtn">
+
+Update Profile
+
+</button>
+
+<button
+id="backHome"
+style="margin-top:10px;">
+
+Back Home
+
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
